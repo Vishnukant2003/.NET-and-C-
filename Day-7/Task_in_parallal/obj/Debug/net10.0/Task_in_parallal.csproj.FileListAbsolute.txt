@@ -1,0 +1,17 @@
+D:\CDAC-notes\.NET-and-C-\Day-7\Task_in_parallal\bin\Debug\net10.0\Task_in_parallal.exe
+D:\CDAC-notes\.NET-and-C-\Day-7\Task_in_parallal\bin\Debug\net10.0\Task_in_parallal.deps.json
+D:\CDAC-notes\.NET-and-C-\Day-7\Task_in_parallal\bin\Debug\net10.0\Task_in_parallal.runtimeconfig.json
+D:\CDAC-notes\.NET-and-C-\Day-7\Task_in_parallal\bin\Debug\net10.0\Task_in_parallal.runtimeconfig.dev.json
+D:\CDAC-notes\.NET-and-C-\Day-7\Task_in_parallal\bin\Debug\net10.0\Task_in_parallal.dll
+D:\CDAC-notes\.NET-and-C-\Day-7\Task_in_parallal\bin\Debug\net10.0\Task_in_parallal.pdb
+D:\CDAC-notes\.NET-and-C-\Day-7\Task_in_parallal\obj\Debug\net10.0\Task_in_parallal.GeneratedMSBuildEditorConfig.editorconfig
+D:\CDAC-notes\.NET-and-C-\Day-7\Task_in_parallal\obj\Debug\net10.0\Task_in_parallal.AssemblyInfoInputs.cache
+D:\CDAC-notes\.NET-and-C-\Day-7\Task_in_parallal\obj\Debug\net10.0\Task_in_parallal.AssemblyInfo.cs
+D:\CDAC-notes\.NET-and-C-\Day-7\Task_in_parallal\obj\Debug\net10.0\Task_in_parallal.csproj.CoreCompileInputs.cache
+D:\CDAC-notes\.NET-and-C-\Day-7\Task_in_parallal\obj\Debug\net10.0\Task_in_parallal.sourcelink.json
+D:\CDAC-notes\.NET-and-C-\Day-7\Task_in_parallal\obj\Debug\net10.0\Task_in_parallal.dll
+D:\CDAC-notes\.NET-and-C-\Day-7\Task_in_parallal\obj\Debug\net10.0\refint\Task_in_parallal.dll
+D:\CDAC-notes\.NET-and-C-\Day-7\Task_in_parallal\obj\Debug\net10.0\Task_in_parallal.pdb
+D:\CDAC-notes\.NET-and-C-\Day-7\Task_in_parallal\obj\Debug\net10.0\Task_in_parallal.genruntimeconfig.cache
+D:\CDAC-notes\.NET-and-C-\Day-7\Task_in_parallal\obj\Debug\net10.0\ref\Task_in_parallal.dll
+D:\CDAC-notes\.NET-and-C-\Day-7\Task_in_parallal\obj\Debug\net10.0\Task_in_.B2D31C79.Up2Date

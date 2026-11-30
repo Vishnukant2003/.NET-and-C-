@@ -42,17 +42,17 @@ namespace LinqExamples
             lstEmp.Add(new Employee { EmpNo = 7, Name = "Arpan", Basic = 10000, DeptNo = 30, Gender = "M" });
             lstEmp.Add(new Employee { EmpNo = 8, Name = "Shraddha", Basic = 11000, DeptNo = 40, Gender = "F" });
         }
-        static void Main()
+        static void Main1()
         {
             AddRecs();
             //var retval = from single_object in collection select something
             //var emps = from emp in lstEmp select emp;
-            var empss = from tempemp in lstEmp select new{ .tempemp.Name  }; //
+            var emps = from emp in lstEmp select emp;
             //IEnumerable<Employee> emps = from emp in lstEmp select emp;
 
-            foreach (Employee item in empss)
+            foreach (Employee item in emps)
             {
-                Console.WriteLine(item.EmpNo);
+                Console.Write(item.EmpNo);
                 Console.WriteLine(item.Name);
 
             }
@@ -76,8 +76,7 @@ namespace LinqExamples
             AddRecs();
             //var retval = from single_object in collection select something
             //var emps = from emp in lstEmp select emp.Name;
-            var emps = from emp in lstEmp select new { emp.EmpNo, emp.Name };
-
+            var emps = from emp in lstEmp select new { emp.EmpNo , emp.Name };
             foreach (var item in emps)
             {
                 Console.WriteLine(item.EmpNo);
@@ -86,11 +85,11 @@ namespace LinqExamples
             }
 
         }
-        static void Main5()
+        static void Main()
         {
             AddRecs();
             var emps = from emp in lstEmp
-                       where emp.Basic > 10000
+                       where emp.Basic > 10000 && emp.Basic < 12000
                        select emp;
             //var emps = from emp in lstEmp
             //           where emp.Basic > 10000 && emp.Basic < 12000

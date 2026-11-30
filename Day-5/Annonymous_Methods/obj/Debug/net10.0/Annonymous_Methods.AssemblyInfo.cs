@@ -14,7 +14,7 @@ using System.Reflection;
 [assembly: System.Reflection.AssemblyCompanyAttribute("Annonymous_Methods")]
 [assembly: System.Reflection.AssemblyConfigurationAttribute("Debug")]
 [assembly: System.Reflection.AssemblyFileVersionAttribute("1.0.0.0")]
-[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+ca0d691e68726be98ee37d36c71d4ee958f7ba03")]
+[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+51b566fb3a77567626158f039d627a4c9f341cae")]
 [assembly: System.Reflection.AssemblyProductAttribute("Annonymous_Methods")]
 [assembly: System.Reflection.AssemblyTitleAttribute("Annonymous_Methods")]
 [assembly: System.Reflection.AssemblyVersionAttribute("1.0.0.0")]
