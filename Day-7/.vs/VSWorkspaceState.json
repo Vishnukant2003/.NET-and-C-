@@ -1,6 +1,8 @@
 {
   "ExpandedNodes": [
-    ""
+    "",
+    "\\LockObject"
   ],
+  "SelectedNode": "\\LockObject\\LockObject.csproj",
   "PreviewInSolutionExplorer": false
 }
